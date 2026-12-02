@@ -1,0 +1,361 @@
+Order ID,Order Date,Region,State,Segment,Category,Product Sub-Category,Quantity,Sales,Profit,Discount
+ORD-0001,2021-10-18,South,Tamil Nadu,Corporate,Office Supplies,Accessories,5,5365.76,1544.63,0.05
+ORD-0002,2021-07-27,East,West Bengal,Consumer,Furniture,Tables,6,3579.92,150.54,0.0
+ORD-0003,2025-06-14,South,Tamil Nadu,Consumer,Office Supplies,Appliances,5,5461.97,917.19,0.1
+ORD-0004,2025-07-12,East,West Bengal,Corporate,Office Supplies,Appliances,10,1884.58,413.19,0.0
+ORD-0005,2025-10-08,East,West Bengal,Corporate,Office Supplies,Appliances,7,2921.46,272.54,0.0
+ORD-0006,2025-06-25,North,Haryana,Corporate,Furniture,Bookcases,5,2493.86,131.54,0.1
+ORD-0007,2023-01-15,South,Kerala,Consumer,Technology,Phones,2,4359.16,1817.76,0.1
+ORD-0008,2025-05-09,West,Chhattisgarh,Consumer,Furniture,Bookcases,9,1941.17,298.78,0.05
+ORD-0009,2023-02-19,West,Gujarat,Consumer,Furniture,Bookcases,6,1927.71,304.72,0.25
+ORD-0010,2023-02-23,East,Bihar,Consumer,Furniture,Storage,9,1538.75,346.49,0.2
+ORD-0011,2023-10-23,North,Punjab,Corporate,Furniture,Bookcases,5,3797.69,757.91,0.15
+ORD-0012,2021-10-06,West,Madhya Pradesh,Corporate,Furniture,Bookcases,9,3442.41,446.46,0.15
+ORD-0013,2023-09-08,West,Chhattisgarh,Home Office,Office Supplies,Appliances,9,2426.63,202.22,0.0
+ORD-0014,2021-03-04,West,Chhattisgarh,Consumer,Technology,Machines,10,1876.59,368.17,0.15
+ORD-0015,2021-10-16,East,Assam,Corporate,Furniture,Bookcases,7,4822.48,869.72,0.2
+ORD-0016,2022-08-01,East,West Bengal,Consumer,Office Supplies,Binders,4,2439.31,641.43,0.1
+ORD-0017,2025-11-01,South,Karnataka,Home Office,Office Supplies,Binders,3,1812.31,398.09,0.25
+ORD-0018,2022-06-18,North,Haryana,Corporate,Office Supplies,Binders,11,2495.6,484.21,0.15
+ORD-0019,2023-05-12,South,Tamil Nadu,Consumer,Furniture,Tables,9,2142.54,78.06,0.0
+ORD-0020,2021-10-20,South,Andhra Pradesh,Corporate,Office Supplies,Appliances,10,4521.2,536.54,0.15
+ORD-0021,2025-02-14,North,Rajasthan,Consumer,Technology,Machines,8,5077.12,346.17,0.05
+ORD-0022,2022-09-18,North,Delhi,Corporate,Furniture,Chairs,4,1100.18,1.48,0.0
+ORD-0023,2022-12-10,South,Kerala,Corporate,Office Supplies,Binders,10,1828.84,237.06,0.2
+ORD-0024,2025-04-22,West,Chhattisgarh,Home Office,Office Supplies,Accessories,9,5320.83,255.22,0.05
+ORD-0025,2021-02-13,North,Punjab,Consumer,Furniture,Storage,10,5688.49,-268.94,0.2
+ORD-0026,2022-10-16,North,Haryana,Home Office,Furniture,Chairs,1,2239.04,-30.29,0.2
+ORD-0027,2023-09-18,South,Andhra Pradesh,Corporate,Furniture,Storage,5,3341.6,1227.08,0.0
+ORD-0028,2024-08-03,West,Chhattisgarh,Consumer,Technology,Copiers,2,3701.63,689.98,0.1
+ORD-0029,2021-04-18,South,Kerala,Corporate,Technology,Machines,2,8528.31,-406.39,0.2
+ORD-0030,2021-04-25,East,Jharkhand,Corporate,Technology,Phones,7,2557.09,25.05,0.15
+ORD-0031,2022-01-05,North,Uttar Pradesh,Corporate,Furniture,Tables,11,1702.54,225.79,0.0
+ORD-0032,2021-04-14,North,Rajasthan,Consumer,Office Supplies,Accessories,2,21894.93,4592.0,0.15
+ORD-0033,2023-06-22,West,Goa,Corporate,Technology,Machines,3,1942.22,87.71,0.25
+ORD-0034,2023-04-01,West,Maharashtra,Home Office,Furniture,Bookcases,6,6587.22,651.12,0.0
+ORD-0035,2022-07-09,West,Madhya Pradesh,Consumer,Furniture,Chairs,2,2401.62,368.76,0.2
+ORD-0036,2024-12-21,West,Gujarat,Corporate,Office Supplies,Accessories,11,6240.28,718.16,0.05
+ORD-0037,2022-01-04,South,Karnataka,Consumer,Office Supplies,Appliances,7,13141.17,807.31,0.1
+ORD-0038,2025-12-09,East,Bihar,Consumer,Office Supplies,Appliances,7,6036.15,1244.62,0.15
+ORD-0039,2025-04-27,South,Kerala,Consumer,Technology,Phones,11,4402.58,464.04,0.05
+ORD-0040,2023-12-27,South,Andhra Pradesh,Home Office,Furniture,Bookcases,10,3685.58,993.23,0.25
+ORD-0041,2022-11-04,West,Goa,Corporate,Office Supplies,Accessories,6,7699.43,1550.09,0.1
+ORD-0042,2024-05-11,South,Karnataka,Corporate,Furniture,Bookcases,5,4353.31,1215.84,0.05
+ORD-0043,2021-12-26,West,Gujarat,Corporate,Office Supplies,Appliances,3,9634.48,3678.83,0.25
+ORD-0044,2021-09-05,South,Telangana,Corporate,Furniture,Bookcases,4,8518.02,-322.37,0.05
+ORD-0045,2025-10-09,North,Rajasthan,Home Office,Office Supplies,Accessories,11,3283.52,460.96,0.25
+ORD-0046,2021-03-07,East,Jharkhand,Corporate,Technology,Machines,11,3494.27,601.97,0.0
+ORD-0047,2022-07-26,South,Karnataka,Home Office,Office Supplies,Binders,8,1491.85,81.49,0.25
+ORD-0048,2025-01-20,North,Punjab,Home Office,Office Supplies,Appliances,5,1391.09,227.69,0.0
+ORD-0049,2023-12-03,North,Rajasthan,Corporate,Technology,Copiers,5,2662.48,786.31,0.15
+ORD-0050,2024-04-26,East,Odisha,Consumer,Office Supplies,Appliances,6,2979.68,227.91,0.0
+ORD-0051,2023-07-05,South,Tamil Nadu,Corporate,Office Supplies,Binders,7,1628.07,302.59,0.2
+ORD-0052,2023-01-27,South,Tamil Nadu,Corporate,Office Supplies,Accessories,9,11158.41,810.22,0.2
+ORD-0053,2023-06-18,South,Karnataka,Corporate,Office Supplies,Binders,9,4044.62,1293.07,0.05
+ORD-0054,2025-04-22,North,Uttar Pradesh,Home Office,Furniture,Tables,9,815.88,49.34,0.15
+ORD-0055,2025-11-21,West,Goa,Consumer,Furniture,Chairs,7,2335.23,127.92,0.0
+ORD-0056,2024-12-24,West,Maharashtra,Home Office,Furniture,Storage,3,1269.55,527.51,0.05
+ORD-0057,2025-09-23,South,Tamil Nadu,Consumer,Office Supplies,Appliances,9,21770.12,422.6,0.1
+ORD-0058,2023-05-04,West,Goa,Consumer,Office Supplies,Binders,11,10134.02,421.34,0.0
+ORD-0059,2025-12-17,North,Uttar Pradesh,Corporate,Technology,Phones,2,2579.88,410.05,0.1
+ORD-0060,2021-07-01,South,Kerala,Consumer,Technology,Copiers,10,2770.68,520.5,0.0
+ORD-0061,2023-08-14,West,Maharashtra,Consumer,Office Supplies,Binders,8,3644.7,737.0,0.25
+ORD-0062,2023-09-24,South,Karnataka,Corporate,Technology,Copiers,6,2061.08,438.97,0.05
+ORD-0063,2025-03-07,North,Haryana,Home Office,Furniture,Storage,3,9160.73,1889.87,0.05
+ORD-0064,2021-01-11,North,Haryana,Home Office,Furniture,Chairs,2,3903.98,103.5,0.25
+ORD-0065,2021-01-11,East,Jharkhand,Consumer,Technology,Phones,11,1059.99,287.57,0.2
+ORD-0066,2025-03-27,West,Maharashtra,Consumer,Office Supplies,Accessories,7,2424.81,464.71,0.15
+ORD-0067,2024-10-20,North,Haryana,Home Office,Office Supplies,Binders,2,2796.75,498.68,0.25
+ORD-0068,2025-11-13,South,Tamil Nadu,Corporate,Furniture,Tables,3,2824.39,328.14,0.05
+ORD-0069,2021-02-12,West,Chhattisgarh,Consumer,Office Supplies,Appliances,6,4077.33,1497.53,0.1
+ORD-0070,2022-07-10,East,West Bengal,Consumer,Furniture,Storage,3,2661.0,406.18,0.2
+ORD-0071,2022-04-22,West,Goa,Corporate,Furniture,Chairs,11,4811.32,1842.15,0.2
+ORD-0072,2022-06-15,West,Gujarat,Corporate,Technology,Copiers,3,10234.89,2330.27,0.2
+ORD-0073,2023-07-21,North,Delhi,Corporate,Technology,Phones,7,2093.67,615.02,0.0
+ORD-0074,2022-08-19,West,Gujarat,Corporate,Technology,Machines,7,2910.49,685.56,0.0
+ORD-0075,2024-09-16,West,Maharashtra,Consumer,Technology,Machines,1,1185.8,85.34,0.25
+ORD-0076,2025-03-22,West,Chhattisgarh,Corporate,Furniture,Storage,11,8798.17,2212.78,0.2
+ORD-0077,2025-12-03,North,Haryana,Corporate,Technology,Machines,3,1494.04,21.61,0.15
+ORD-0078,2024-03-05,North,Uttar Pradesh,Consumer,Office Supplies,Binders,6,6981.04,1626.94,0.1
+ORD-0079,2024-07-20,East,Assam,Consumer,Technology,Machines,9,4311.45,1181.1,0.05
+ORD-0080,2023-02-26,West,Chhattisgarh,Consumer,Furniture,Bookcases,8,4837.19,-531.08,0.0
+ORD-0081,2023-08-20,South,Karnataka,Corporate,Furniture,Tables,5,2273.07,437.91,0.2
+ORD-0082,2022-09-25,South,Andhra Pradesh,Home Office,Office Supplies,Appliances,9,3836.67,738.33,0.1
+ORD-0083,2023-04-09,South,Telangana,Corporate,Office Supplies,Appliances,2,4226.82,1246.82,0.15
+ORD-0084,2023-09-11,West,Goa,Corporate,Furniture,Storage,11,8629.54,740.15,0.25
+ORD-0085,2022-10-17,South,Andhra Pradesh,Home Office,Technology,Copiers,6,3319.03,1060.35,0.0
+ORD-0086,2024-11-26,West,Maharashtra,Consumer,Technology,Machines,10,4722.89,1697.02,0.15
+ORD-0087,2021-02-13,North,Punjab,Consumer,Office Supplies,Binders,7,2446.7,423.15,0.0
+ORD-0088,2023-09-23,West,Maharashtra,Home Office,Furniture,Bookcases,4,1460.35,-163.78,0.1
+ORD-0089,2021-04-14,West,Madhya Pradesh,Corporate,Office Supplies,Binders,11,3942.53,21.56,0.1
+ORD-0090,2025-01-24,North,Punjab,Consumer,Technology,Copiers,1,2424.42,521.56,0.0
+ORD-0091,2024-12-01,East,Jharkhand,Consumer,Furniture,Chairs,8,3604.21,905.44,0.2
+ORD-0092,2025-11-01,East,West Bengal,Consumer,Office Supplies,Accessories,10,2083.83,288.5,0.2
+ORD-0093,2025-03-01,East,Bihar,Corporate,Office Supplies,Binders,11,4622.81,661.52,0.0
+ORD-0094,2021-02-02,West,Madhya Pradesh,Consumer,Technology,Copiers,11,901.91,3.99,0.05
+ORD-0095,2022-11-07,North,Delhi,Home Office,Furniture,Chairs,1,5362.21,674.64,0.0
+ORD-0096,2024-11-19,East,Assam,Home Office,Furniture,Chairs,2,7808.72,1184.61,0.0
+ORD-0097,2024-07-15,East,Odisha,Consumer,Furniture,Tables,9,3497.77,-71.66,0.1
+ORD-0098,2021-10-20,North,Haryana,Consumer,Office Supplies,Accessories,2,1849.58,216.47,0.2
+ORD-0099,2023-12-21,North,Uttar Pradesh,Consumer,Technology,Machines,7,4252.82,-190.8,0.0
+ORD-0100,2021-03-24,South,Tamil Nadu,Home Office,Office Supplies,Binders,5,1002.16,271.98,0.0
+ORD-0101,2024-03-11,West,Goa,Consumer,Furniture,Bookcases,11,2153.21,282.82,0.05
+ORD-0102,2024-11-16,South,Kerala,Home Office,Furniture,Storage,6,4168.24,1327.5,0.05
+ORD-0103,2023-07-15,West,Madhya Pradesh,Corporate,Office Supplies,Appliances,8,2655.88,820.01,0.0
+ORD-0104,2021-06-14,South,Andhra Pradesh,Home Office,Technology,Machines,2,4132.77,1298.19,0.0
+ORD-0105,2025-02-26,West,Gujarat,Home Office,Furniture,Storage,4,6631.3,388.07,0.2
+ORD-0106,2024-05-18,North,Rajasthan,Corporate,Office Supplies,Appliances,10,4040.16,302.99,0.05
+ORD-0107,2025-08-17,North,Uttar Pradesh,Home Office,Technology,Copiers,4,2445.15,305.2,0.1
+ORD-0108,2023-02-07,North,Rajasthan,Home Office,Office Supplies,Appliances,7,1762.77,355.59,0.2
+ORD-0109,2023-08-16,North,Uttar Pradesh,Consumer,Office Supplies,Binders,8,4926.88,587.72,0.1
+ORD-0110,2023-03-12,West,Madhya Pradesh,Corporate,Technology,Phones,11,3308.07,1610.11,0.15
+ORD-0111,2025-09-16,North,Rajasthan,Home Office,Furniture,Chairs,10,4805.45,736.13,0.2
+ORD-0112,2023-04-22,West,Madhya Pradesh,Consumer,Technology,Copiers,5,4357.68,251.94,0.1
+ORD-0113,2021-02-02,South,Andhra Pradesh,Consumer,Furniture,Storage,1,6670.41,1360.66,0.0
+ORD-0114,2022-07-10,East,Assam,Corporate,Furniture,Storage,1,2695.56,774.34,0.2
+ORD-0115,2025-01-12,West,Gujarat,Consumer,Technology,Machines,10,1246.64,303.76,0.2
+ORD-0116,2021-03-17,South,Tamil Nadu,Home Office,Technology,Phones,6,1240.63,-242.85,0.25
+ORD-0117,2021-12-13,West,Gujarat,Consumer,Office Supplies,Accessories,9,2289.93,494.19,0.0
+ORD-0118,2024-10-11,North,Uttar Pradesh,Consumer,Technology,Phones,8,3514.53,526.01,0.05
+ORD-0119,2024-07-13,North,Haryana,Consumer,Furniture,Chairs,2,2106.03,563.86,0.25
+ORD-0120,2025-12-16,West,Chhattisgarh,Consumer,Furniture,Bookcases,8,1850.11,444.57,0.0
+ORD-0121,2023-06-23,South,Tamil Nadu,Consumer,Office Supplies,Binders,5,8482.66,1491.07,0.0
+ORD-0122,2023-06-13,West,Chhattisgarh,Consumer,Furniture,Bookcases,3,2604.12,-85.77,0.25
+ORD-0123,2025-01-18,East,Jharkhand,Consumer,Furniture,Bookcases,3,4985.83,76.52,0.25
+ORD-0124,2023-09-14,West,Madhya Pradesh,Consumer,Office Supplies,Accessories,10,1975.81,-83.73,0.25
+ORD-0125,2025-08-16,North,Haryana,Corporate,Technology,Phones,8,2794.21,435.61,0.15
+ORD-0126,2021-09-10,East,Jharkhand,Corporate,Technology,Copiers,11,5215.82,1327.53,0.25
+ORD-0127,2022-06-15,South,Kerala,Consumer,Office Supplies,Appliances,9,12367.13,1849.49,0.1
+ORD-0128,2025-04-16,West,Maharashtra,Corporate,Furniture,Chairs,7,1684.17,43.22,0.1
+ORD-0129,2025-07-14,West,Gujarat,Corporate,Technology,Machines,2,3146.54,425.15,0.15
+ORD-0130,2024-05-05,West,Gujarat,Home Office,Furniture,Storage,3,5914.25,1471.05,0.0
+ORD-0131,2024-12-19,North,Haryana,Home Office,Office Supplies,Accessories,5,3722.62,-51.28,0.15
+ORD-0132,2021-05-08,East,West Bengal,Consumer,Technology,Phones,8,1835.73,335.54,0.25
+ORD-0133,2025-08-24,East,West Bengal,Consumer,Furniture,Bookcases,6,2795.77,345.6,0.15
+ORD-0134,2024-04-27,West,Gujarat,Consumer,Technology,Copiers,1,2721.79,85.31,0.0
+ORD-0135,2023-09-22,South,Andhra Pradesh,Consumer,Furniture,Tables,5,1911.51,206.93,0.1
+ORD-0136,2025-02-27,West,Maharashtra,Home Office,Furniture,Bookcases,11,3873.34,1156.41,0.2
+ORD-0137,2024-05-01,West,Chhattisgarh,Home Office,Furniture,Tables,2,1432.68,41.79,0.25
+ORD-0138,2023-11-27,North,Rajasthan,Consumer,Furniture,Bookcases,3,3854.82,-512.67,0.1
+ORD-0139,2021-10-18,South,Karnataka,Home Office,Office Supplies,Binders,1,2190.9,183.17,0.05
+ORD-0140,2025-06-23,West,Chhattisgarh,Home Office,Furniture,Storage,11,4408.39,-186.35,0.0
+ORD-0141,2022-02-26,North,Rajasthan,Home Office,Office Supplies,Accessories,8,1305.8,278.86,0.0
+ORD-0142,2025-09-20,North,Haryana,Consumer,Furniture,Bookcases,10,5239.51,571.09,0.05
+ORD-0143,2021-08-07,West,Gujarat,Consumer,Furniture,Bookcases,10,3363.95,377.67,0.05
+ORD-0144,2024-07-01,West,Maharashtra,Home Office,Technology,Machines,7,2329.14,71.28,0.2
+ORD-0145,2022-03-12,South,Karnataka,Corporate,Furniture,Chairs,10,9387.26,4514.52,0.25
+ORD-0146,2022-09-16,South,Tamil Nadu,Home Office,Office Supplies,Appliances,7,2692.39,338.31,0.25
+ORD-0147,2025-03-19,South,Tamil Nadu,Consumer,Technology,Copiers,1,4632.86,-89.55,0.1
+ORD-0148,2025-07-27,West,Chhattisgarh,Consumer,Office Supplies,Appliances,6,3684.07,440.32,0.0
+ORD-0149,2021-07-06,West,Gujarat,Home Office,Office Supplies,Accessories,11,1442.3,-68.77,0.0
+ORD-0150,2022-06-25,North,Delhi,Corporate,Furniture,Storage,2,10949.91,1687.37,0.1
+ORD-0151,2021-01-10,North,Rajasthan,Home Office,Furniture,Chairs,3,4054.61,225.9,0.25
+ORD-0152,2024-11-10,East,Odisha,Home Office,Technology,Phones,11,2669.2,-114.87,0.2
+ORD-0153,2023-07-27,East,Bihar,Corporate,Furniture,Storage,4,3124.31,-92.72,0.15
+ORD-0154,2022-11-25,North,Uttar Pradesh,Home Office,Office Supplies,Accessories,3,2345.45,-346.59,0.15
+ORD-0155,2024-08-01,South,Tamil Nadu,Consumer,Office Supplies,Appliances,4,1399.77,364.36,0.05
+ORD-0156,2021-05-24,North,Punjab,Home Office,Office Supplies,Appliances,3,4231.52,890.41,0.2
+ORD-0157,2023-10-18,South,Telangana,Home Office,Furniture,Tables,5,4945.86,1138.57,0.15
+ORD-0158,2024-04-22,West,Maharashtra,Corporate,Furniture,Tables,6,2379.04,101.71,0.05
+ORD-0159,2021-07-09,North,Punjab,Home Office,Furniture,Bookcases,2,2444.89,70.97,0.2
+ORD-0160,2023-12-12,East,Bihar,Consumer,Furniture,Storage,9,6117.05,-674.18,0.0
+ORD-0161,2022-01-02,East,Odisha,Consumer,Technology,Machines,3,1761.0,-52.51,0.05
+ORD-0162,2023-10-09,South,Andhra Pradesh,Corporate,Technology,Machines,7,2809.36,-80.62,0.1
+ORD-0163,2024-01-25,North,Delhi,Corporate,Office Supplies,Accessories,8,1822.8,441.16,0.1
+ORD-0164,2022-03-12,East,West Bengal,Corporate,Office Supplies,Binders,5,3265.37,846.38,0.25
+ORD-0165,2021-01-03,East,Jharkhand,Consumer,Furniture,Bookcases,6,1494.69,-160.85,0.1
+ORD-0166,2023-07-22,South,Andhra Pradesh,Corporate,Technology,Machines,3,1695.14,141.47,0.05
+ORD-0167,2023-03-25,North,Delhi,Home Office,Technology,Copiers,6,1808.27,606.39,0.2
+ORD-0168,2022-03-26,East,West Bengal,Consumer,Furniture,Storage,10,1570.1,40.28,0.2
+ORD-0169,2021-02-17,West,Gujarat,Home Office,Furniture,Bookcases,1,2916.13,330.62,0.0
+ORD-0170,2021-12-06,South,Tamil Nadu,Consumer,Office Supplies,Appliances,8,5566.69,-191.41,0.15
+ORD-0171,2023-03-03,South,Karnataka,Consumer,Office Supplies,Accessories,7,1696.96,-107.21,0.1
+ORD-0172,2021-04-24,West,Madhya Pradesh,Corporate,Office Supplies,Binders,10,10598.17,2511.3,0.2
+ORD-0173,2025-11-08,West,Goa,Corporate,Office Supplies,Accessories,3,2712.1,144.26,0.25
+ORD-0174,2024-11-27,South,Andhra Pradesh,Consumer,Furniture,Chairs,2,6894.17,341.25,0.05
+ORD-0175,2023-10-04,North,Punjab,Home Office,Office Supplies,Accessories,7,7422.58,1753.54,0.15
+ORD-0176,2022-10-03,West,Gujarat,Home Office,Furniture,Bookcases,5,4111.38,-551.06,0.0
+ORD-0177,2024-02-18,North,Uttar Pradesh,Corporate,Technology,Machines,8,9829.87,2973.33,0.2
+ORD-0178,2022-02-25,North,Punjab,Corporate,Furniture,Bookcases,9,7926.02,764.44,0.0
+ORD-0179,2024-09-02,South,Karnataka,Home Office,Office Supplies,Binders,2,3426.35,12.61,0.05
+ORD-0180,2021-12-01,West,Chhattisgarh,Home Office,Technology,Machines,5,10597.94,1985.05,0.0
+ORD-0181,2023-11-03,South,Telangana,Corporate,Office Supplies,Binders,10,2887.38,130.25,0.05
+ORD-0182,2022-09-02,South,Telangana,Home Office,Furniture,Tables,4,1461.61,206.59,0.15
+ORD-0183,2025-11-06,East,Assam,Corporate,Office Supplies,Binders,1,6293.08,1901.18,0.25
+ORD-0184,2025-11-07,West,Chhattisgarh,Home Office,Furniture,Chairs,6,1902.11,56.98,0.1
+ORD-0185,2024-09-15,East,Assam,Corporate,Technology,Phones,8,6734.42,1071.67,0.2
+ORD-0186,2025-02-12,North,Haryana,Consumer,Furniture,Bookcases,1,3794.09,211.52,0.2
+ORD-0187,2022-07-12,North,Rajasthan,Home Office,Technology,Phones,5,2190.22,432.29,0.15
+ORD-0188,2022-02-19,North,Uttar Pradesh,Consumer,Office Supplies,Accessories,3,3934.67,91.55,0.05
+ORD-0189,2024-03-25,East,Assam,Corporate,Technology,Copiers,10,4051.42,144.03,0.1
+ORD-0190,2023-11-20,East,Bihar,Corporate,Technology,Machines,5,3357.4,331.41,0.15
+ORD-0191,2021-09-18,West,Chhattisgarh,Corporate,Office Supplies,Appliances,9,4261.42,1544.22,0.1
+ORD-0192,2021-10-25,South,Telangana,Consumer,Technology,Machines,6,2019.53,-55.18,0.0
+ORD-0193,2021-03-12,South,Tamil Nadu,Corporate,Technology,Copiers,9,2648.21,1068.84,0.25
+ORD-0194,2022-10-20,North,Haryana,Consumer,Furniture,Chairs,7,3100.62,544.86,0.05
+ORD-0195,2022-08-16,East,West Bengal,Consumer,Office Supplies,Accessories,7,2080.32,574.75,0.15
+ORD-0196,2025-07-13,North,Haryana,Home Office,Furniture,Chairs,4,5946.7,973.65,0.1
+ORD-0197,2024-02-09,South,Telangana,Corporate,Office Supplies,Appliances,2,4342.6,-249.42,0.0
+ORD-0198,2025-09-07,East,Bihar,Consumer,Furniture,Bookcases,7,1290.14,94.17,0.25
+ORD-0199,2022-04-13,East,Assam,Home Office,Office Supplies,Accessories,3,1376.89,153.06,0.0
+ORD-0200,2023-06-08,North,Delhi,Home Office,Furniture,Chairs,1,3949.17,154.23,0.25
+ORD-0201,2022-08-19,South,Telangana,Corporate,Furniture,Storage,6,922.34,160.05,0.0
+ORD-0202,2022-04-21,East,Odisha,Home Office,Furniture,Storage,2,3235.09,605.18,0.25
+ORD-0203,2024-12-10,West,Maharashtra,Consumer,Furniture,Bookcases,11,1618.64,185.61,0.25
+ORD-0204,2022-03-15,East,Jharkhand,Home Office,Office Supplies,Appliances,9,648.0,-28.82,0.15
+ORD-0205,2023-07-15,West,Goa,Corporate,Office Supplies,Appliances,2,3378.13,464.8,0.0
+ORD-0206,2025-05-16,West,Chhattisgarh,Home Office,Office Supplies,Accessories,10,1880.88,409.03,0.1
+ORD-0207,2025-05-03,South,Telangana,Home Office,Technology,Copiers,9,2993.39,1049.46,0.15
+ORD-0208,2025-05-04,East,Odisha,Home Office,Technology,Copiers,5,2845.43,19.23,0.05
+ORD-0209,2021-11-17,North,Punjab,Corporate,Furniture,Tables,2,4264.46,689.43,0.05
+ORD-0210,2022-11-20,West,Gujarat,Home Office,Office Supplies,Accessories,6,6991.01,2323.51,0.15
+ORD-0211,2024-03-09,West,Maharashtra,Home Office,Technology,Phones,3,2679.43,149.94,0.0
+ORD-0212,2025-01-21,North,Delhi,Consumer,Furniture,Bookcases,5,2957.2,904.49,0.15
+ORD-0213,2022-07-23,South,Karnataka,Consumer,Technology,Copiers,5,3460.66,556.2,0.05
+ORD-0214,2025-02-14,North,Rajasthan,Corporate,Furniture,Storage,5,9612.37,2039.31,0.15
+ORD-0215,2025-03-05,West,Chhattisgarh,Home Office,Office Supplies,Appliances,3,6070.45,1602.09,0.0
+ORD-0216,2025-01-09,South,Karnataka,Consumer,Office Supplies,Binders,11,4532.36,1378.0,0.1
+ORD-0217,2023-07-18,South,Kerala,Consumer,Furniture,Tables,3,490.35,61.76,0.2
+ORD-0218,2024-05-13,West,Chhattisgarh,Corporate,Technology,Phones,8,4418.92,1026.53,0.1
+ORD-0219,2023-01-26,South,Telangana,Corporate,Furniture,Chairs,4,2405.18,1068.26,0.0
+ORD-0220,2024-08-22,North,Delhi,Consumer,Office Supplies,Binders,6,9423.56,1655.94,0.1
+ORD-0221,2022-08-21,East,West Bengal,Home Office,Technology,Phones,1,1356.85,175.44,0.25
+ORD-0222,2021-05-13,West,Gujarat,Consumer,Office Supplies,Binders,9,3369.43,424.77,0.15
+ORD-0223,2023-05-05,West,Chhattisgarh,Home Office,Furniture,Storage,11,1720.18,60.22,0.2
+ORD-0224,2023-04-18,North,Haryana,Consumer,Furniture,Bookcases,7,1311.67,174.79,0.25
+ORD-0225,2023-05-16,West,Gujarat,Home Office,Office Supplies,Binders,2,5314.15,1089.01,0.15
+ORD-0226,2021-12-13,West,Chhattisgarh,Corporate,Office Supplies,Binders,9,4085.4,566.59,0.15
+ORD-0227,2021-04-10,West,Madhya Pradesh,Corporate,Office Supplies,Binders,11,10575.98,3519.44,0.1
+ORD-0228,2023-11-16,East,Bihar,Consumer,Furniture,Storage,8,5423.16,946.57,0.25
+ORD-0229,2022-06-06,South,Telangana,Corporate,Office Supplies,Binders,8,2050.76,256.88,0.1
+ORD-0230,2023-04-04,West,Goa,Corporate,Furniture,Tables,2,4109.83,720.9,0.15
+ORD-0231,2024-08-09,North,Punjab,Consumer,Furniture,Chairs,1,1476.41,491.76,0.0
+ORD-0232,2024-12-24,South,Telangana,Corporate,Technology,Copiers,2,1670.24,87.65,0.0
+ORD-0233,2025-04-21,East,Bihar,Home Office,Office Supplies,Appliances,2,4928.58,989.59,0.25
+ORD-0234,2025-09-06,East,West Bengal,Consumer,Office Supplies,Appliances,9,4917.17,-457.07,0.25
+ORD-0235,2023-08-21,South,Telangana,Home Office,Office Supplies,Appliances,3,3284.56,937.62,0.2
+ORD-0236,2025-07-11,North,Rajasthan,Home Office,Technology,Copiers,6,2379.78,519.31,0.1
+ORD-0237,2024-11-26,North,Uttar Pradesh,Consumer,Technology,Copiers,7,2292.62,588.47,0.25
+ORD-0238,2025-04-09,East,Jharkhand,Corporate,Office Supplies,Accessories,5,6204.51,1605.9,0.15
+ORD-0239,2025-05-22,South,Telangana,Consumer,Furniture,Tables,3,2322.78,337.06,0.05
+ORD-0240,2025-12-27,West,Gujarat,Consumer,Furniture,Bookcases,3,1469.77,81.59,0.2
+ORD-0241,2021-06-17,East,Jharkhand,Corporate,Office Supplies,Appliances,6,8576.74,1655.15,0.15
+ORD-0242,2022-04-07,North,Haryana,Corporate,Office Supplies,Binders,4,4398.74,688.66,0.05
+ORD-0243,2024-10-08,West,Gujarat,Corporate,Furniture,Storage,10,2167.14,363.58,0.0
+ORD-0244,2022-06-22,West,Madhya Pradesh,Consumer,Technology,Phones,8,8428.14,1270.27,0.2
+ORD-0245,2024-02-04,North,Rajasthan,Home Office,Furniture,Bookcases,5,1169.91,-34.57,0.25
+ORD-0246,2021-01-12,East,Jharkhand,Corporate,Technology,Machines,4,20455.09,503.4,0.25
+ORD-0247,2024-01-26,South,Tamil Nadu,Consumer,Office Supplies,Appliances,2,4364.18,730.69,0.1
+ORD-0248,2025-03-18,South,Telangana,Corporate,Technology,Phones,7,1327.73,-13.59,0.05
+ORD-0249,2021-06-14,South,Andhra Pradesh,Corporate,Office Supplies,Binders,7,3312.73,895.74,0.2
+ORD-0250,2024-01-27,West,Madhya Pradesh,Consumer,Office Supplies,Binders,8,7310.67,2555.1,0.2
+ORD-0251,2021-12-09,North,Delhi,Home Office,Office Supplies,Binders,4,6867.56,1604.89,0.05
+ORD-0252,2021-05-19,West,Madhya Pradesh,Home Office,Office Supplies,Appliances,8,1614.42,394.06,0.2
+ORD-0253,2025-10-26,East,Odisha,Consumer,Technology,Phones,5,5688.17,1925.38,0.2
+ORD-0254,2025-03-14,South,Karnataka,Corporate,Office Supplies,Accessories,7,2817.81,527.62,0.25
+ORD-0255,2025-02-09,East,West Bengal,Corporate,Furniture,Chairs,2,4141.54,233.44,0.15
+ORD-0256,2021-03-01,West,Maharashtra,Consumer,Furniture,Bookcases,2,2023.58,104.62,0.0
+ORD-0257,2022-08-21,East,West Bengal,Home Office,Furniture,Tables,10,3090.26,156.78,0.0
+ORD-0258,2025-04-23,North,Uttar Pradesh,Home Office,Technology,Machines,1,2776.66,-6.39,0.0
+ORD-0259,2023-05-15,North,Rajasthan,Home Office,Office Supplies,Appliances,9,3429.29,564.01,0.05
+ORD-0260,2023-07-21,West,Gujarat,Home Office,Office Supplies,Accessories,5,10069.0,-1191.7,0.05
+ORD-0261,2024-03-18,South,Tamil Nadu,Home Office,Office Supplies,Appliances,9,5159.36,1118.4,0.1
+ORD-0262,2021-02-05,South,Telangana,Consumer,Technology,Phones,8,6435.77,1171.87,0.25
+ORD-0263,2025-02-27,West,Gujarat,Consumer,Furniture,Bookcases,8,5185.29,483.65,0.05
+ORD-0264,2025-12-27,South,Kerala,Corporate,Furniture,Bookcases,7,669.77,-50.31,0.05
+ORD-0265,2023-08-26,East,Assam,Consumer,Furniture,Chairs,4,1236.75,51.67,0.2
+ORD-0266,2023-05-23,East,Bihar,Corporate,Furniture,Bookcases,6,10626.78,484.48,0.0
+ORD-0267,2025-08-11,North,Uttar Pradesh,Consumer,Furniture,Storage,6,3053.45,122.93,0.05
+ORD-0268,2024-02-23,North,Rajasthan,Home Office,Furniture,Chairs,9,2007.64,357.03,0.05
+ORD-0269,2021-07-05,West,Madhya Pradesh,Corporate,Office Supplies,Binders,4,5741.9,453.46,0.25
+ORD-0270,2021-05-01,South,Tamil Nadu,Consumer,Office Supplies,Appliances,9,1346.61,164.36,0.15
+ORD-0271,2024-03-23,North,Haryana,Corporate,Technology,Phones,10,8916.48,2638.4,0.25
+ORD-0272,2025-06-02,South,Telangana,Consumer,Furniture,Storage,6,11579.2,4576.77,0.05
+ORD-0273,2022-09-01,West,Chhattisgarh,Consumer,Furniture,Chairs,3,1655.93,2.14,0.0
+ORD-0274,2023-07-05,West,Chhattisgarh,Home Office,Furniture,Tables,2,3082.33,5.96,0.05
+ORD-0275,2022-05-07,South,Telangana,Corporate,Furniture,Chairs,1,14516.79,3058.71,0.25
+ORD-0276,2024-06-06,South,Karnataka,Corporate,Furniture,Bookcases,8,2919.38,27.36,0.0
+ORD-0277,2024-02-02,South,Andhra Pradesh,Corporate,Office Supplies,Accessories,2,763.29,24.09,0.05
+ORD-0278,2025-12-21,South,Telangana,Home Office,Technology,Phones,2,7622.55,1595.54,0.25
+ORD-0279,2023-01-06,South,Telangana,Consumer,Office Supplies,Binders,5,5290.48,480.39,0.0
+ORD-0280,2023-11-22,South,Telangana,Consumer,Office Supplies,Binders,4,2304.9,58.24,0.1
+ORD-0281,2023-06-08,East,Assam,Consumer,Furniture,Storage,11,3485.02,694.36,0.2
+ORD-0282,2023-06-04,North,Rajasthan,Corporate,Furniture,Chairs,11,4773.57,1189.49,0.0
+ORD-0283,2024-11-01,West,Maharashtra,Consumer,Technology,Phones,7,9841.18,947.54,0.1
+ORD-0284,2023-10-18,South,Tamil Nadu,Consumer,Furniture,Chairs,9,2520.22,-143.46,0.1
+ORD-0285,2024-04-08,North,Punjab,Consumer,Office Supplies,Binders,5,8830.04,568.4,0.05
+ORD-0286,2024-05-15,South,Kerala,Corporate,Furniture,Storage,1,2189.62,586.69,0.1
+ORD-0287,2023-02-09,North,Delhi,Home Office,Office Supplies,Appliances,2,6307.97,1083.01,0.25
+ORD-0288,2022-10-16,West,Gujarat,Consumer,Technology,Machines,6,3190.03,210.99,0.2
+ORD-0289,2025-12-05,East,Odisha,Home Office,Furniture,Tables,7,4845.52,1281.33,0.15
+ORD-0290,2025-11-11,South,Telangana,Corporate,Furniture,Bookcases,11,4198.51,84.68,0.0
+ORD-0291,2024-01-26,East,West Bengal,Home Office,Furniture,Storage,8,4173.06,558.51,0.1
+ORD-0292,2024-02-24,South,Kerala,Home Office,Office Supplies,Accessories,5,889.65,227.31,0.0
+ORD-0293,2023-10-26,West,Gujarat,Consumer,Technology,Phones,4,3245.09,1299.4,0.25
+ORD-0294,2023-01-08,South,Telangana,Home Office,Office Supplies,Accessories,2,2476.53,278.98,0.1
+ORD-0295,2022-07-07,East,Bihar,Consumer,Office Supplies,Binders,11,1183.05,95.39,0.25
+ORD-0296,2021-12-17,East,Jharkhand,Home Office,Furniture,Tables,5,3411.01,-580.31,0.2
+ORD-0297,2023-06-07,West,Chhattisgarh,Consumer,Furniture,Storage,7,656.91,26.56,0.25
+ORD-0298,2023-12-10,West,Maharashtra,Consumer,Office Supplies,Binders,10,2628.35,48.36,0.2
+ORD-0299,2022-11-02,South,Tamil Nadu,Consumer,Furniture,Bookcases,4,4757.84,1429.0,0.0
+ORD-0300,2021-12-15,South,Tamil Nadu,Corporate,Furniture,Tables,7,1254.78,298.45,0.0
+ORD-0301,2024-09-04,East,Jharkhand,Home Office,Office Supplies,Accessories,5,1192.88,223.61,0.15
+ORD-0302,2023-12-15,North,Delhi,Home Office,Furniture,Tables,7,1172.88,76.4,0.05
+ORD-0303,2023-05-06,East,Odisha,Corporate,Office Supplies,Accessories,2,5824.06,1207.98,0.05
+ORD-0304,2025-05-27,South,Telangana,Home Office,Technology,Copiers,11,4467.39,1067.47,0.25
+ORD-0305,2025-08-10,West,Gujarat,Corporate,Office Supplies,Appliances,5,4350.59,990.54,0.05
+ORD-0306,2023-05-27,West,Chhattisgarh,Consumer,Furniture,Tables,3,14785.45,1762.74,0.2
+ORD-0307,2023-04-15,South,Telangana,Corporate,Furniture,Bookcases,10,2795.11,454.13,0.2
+ORD-0308,2025-11-04,North,Uttar Pradesh,Consumer,Office Supplies,Accessories,11,5266.98,2051.78,0.0
+ORD-0309,2024-07-02,South,Telangana,Consumer,Furniture,Bookcases,11,2523.19,124.96,0.2
+ORD-0310,2023-12-02,South,Tamil Nadu,Home Office,Furniture,Tables,9,1067.86,195.89,0.05
+ORD-0311,2023-04-06,East,West Bengal,Corporate,Office Supplies,Appliances,11,7813.51,2535.3,0.0
+ORD-0312,2024-07-23,West,Chhattisgarh,Home Office,Technology,Machines,4,5647.28,726.14,0.25
+ORD-0313,2024-02-25,West,Maharashtra,Corporate,Technology,Machines,9,4728.9,549.84,0.25
+ORD-0314,2025-03-27,North,Haryana,Home Office,Office Supplies,Binders,6,7309.44,-1345.28,0.1
+ORD-0315,2025-05-08,North,Rajasthan,Corporate,Furniture,Chairs,4,3502.45,1137.77,0.2
+ORD-0316,2021-07-22,South,Tamil Nadu,Home Office,Technology,Phones,10,1816.59,144.18,0.15
+ORD-0317,2021-01-09,East,Odisha,Home Office,Office Supplies,Binders,2,976.24,374.37,0.2
+ORD-0318,2022-05-14,South,Telangana,Consumer,Technology,Copiers,1,4789.14,-43.96,0.05
+ORD-0319,2023-01-10,North,Uttar Pradesh,Consumer,Technology,Phones,2,2393.29,216.17,0.0
+ORD-0320,2023-05-25,East,West Bengal,Consumer,Office Supplies,Appliances,9,5032.32,799.86,0.05
+ORD-0321,2023-10-24,South,Kerala,Consumer,Office Supplies,Accessories,7,1188.97,370.14,0.0
+ORD-0322,2022-02-03,East,Jharkhand,Consumer,Office Supplies,Accessories,7,14031.05,3921.1,0.25
+ORD-0323,2025-05-09,South,Karnataka,Home Office,Technology,Copiers,9,2875.22,594.78,0.15
+ORD-0324,2022-03-18,West,Maharashtra,Home Office,Office Supplies,Binders,9,1821.77,471.71,0.05
+ORD-0325,2024-09-25,West,Gujarat,Home Office,Furniture,Tables,2,2762.51,-86.96,0.2
+ORD-0326,2021-08-14,West,Chhattisgarh,Corporate,Furniture,Tables,11,3843.03,326.6,0.1
+ORD-0327,2022-12-03,North,Haryana,Home Office,Furniture,Chairs,6,6826.36,547.78,0.25
+ORD-0328,2021-09-17,East,Odisha,Corporate,Furniture,Chairs,7,8393.04,1323.72,0.0
+ORD-0329,2023-12-01,West,Madhya Pradesh,Corporate,Technology,Machines,6,2699.26,64.28,0.2
+ORD-0330,2021-10-23,West,Gujarat,Home Office,Office Supplies,Accessories,10,3076.67,346.34,0.1
+ORD-0331,2023-08-06,West,Goa,Corporate,Technology,Phones,10,3494.63,1360.24,0.1
+ORD-0332,2024-10-19,West,Maharashtra,Consumer,Office Supplies,Appliances,7,2057.0,118.38,0.1
+ORD-0333,2024-10-10,North,Punjab,Corporate,Furniture,Storage,6,1427.73,16.8,0.15
+ORD-0334,2022-08-21,West,Gujarat,Home Office,Technology,Phones,5,3537.46,1043.57,0.15
+ORD-0335,2021-09-07,South,Andhra Pradesh,Consumer,Office Supplies,Binders,10,2963.66,1219.6,0.0
+ORD-0336,2025-10-05,South,Telangana,Consumer,Office Supplies,Appliances,4,9984.65,2136.69,0.15
+ORD-0337,2021-11-20,West,Chhattisgarh,Corporate,Office Supplies,Appliances,9,5461.32,425.23,0.2
+ORD-0338,2022-10-13,West,Chhattisgarh,Corporate,Furniture,Chairs,3,4078.31,801.18,0.05
+ORD-0339,2022-02-20,West,Gujarat,Home Office,Technology,Machines,7,1641.55,61.67,0.1
+ORD-0340,2023-03-22,East,Bihar,Consumer,Technology,Phones,3,1560.01,382.88,0.1
+ORD-0341,2023-10-08,East,Assam,Corporate,Furniture,Bookcases,3,7795.84,1049.59,0.05
+ORD-0342,2023-05-11,West,Maharashtra,Corporate,Technology,Copiers,2,837.42,142.21,0.05
+ORD-0343,2021-04-10,North,Haryana,Corporate,Furniture,Bookcases,2,4704.54,952.54,0.25
+ORD-0344,2022-11-07,South,Kerala,Consumer,Furniture,Chairs,5,3777.02,280.31,0.1
+ORD-0345,2024-08-01,South,Karnataka,Corporate,Technology,Phones,10,1444.89,-223.9,0.1
+ORD-0346,2025-10-25,South,Tamil Nadu,Corporate,Office Supplies,Appliances,9,2500.13,761.2,0.0
+ORD-0347,2024-01-16,North,Rajasthan,Consumer,Technology,Phones,6,4920.83,1115.27,0.1
+ORD-0348,2023-10-15,North,Rajasthan,Consumer,Furniture,Storage,8,1545.13,619.68,0.05
+ORD-0349,2021-10-02,West,Goa,Corporate,Technology,Machines,10,1799.61,498.43,0.0
+ORD-0350,2025-02-09,West,Maharashtra,Home Office,Office Supplies,Binders,10,3843.05,566.48,0.15
+ORD-0351,2024-12-12,West,Chhattisgarh,Home Office,Furniture,Bookcases,4,1954.51,285.64,0.05
+ORD-0352,2021-03-06,West,Maharashtra,Home Office,Office Supplies,Accessories,9,2057.36,185.56,0.1
+ORD-0353,2021-11-01,North,Punjab,Home Office,Technology,Copiers,8,2051.66,518.22,0.05
+ORD-0354,2025-12-08,South,Tamil Nadu,Home Office,Office Supplies,Binders,4,2553.38,451.41,0.2
+ORD-0355,2025-10-12,East,Bihar,Corporate,Office Supplies,Binders,3,2180.64,77.16,0.15
+ORD-0356,2022-01-12,East,West Bengal,Consumer,Furniture,Bookcases,9,1174.25,97.48,0.2
+ORD-0357,2024-10-16,South,Kerala,Home Office,Technology,Machines,5,1280.7,-91.55,0.2
+ORD-0358,2021-07-16,West,Goa,Consumer,Technology,Copiers,3,781.16,157.39,0.05
+ORD-0359,2025-07-20,South,Kerala,Home Office,Office Supplies,Accessories,9,2086.0,303.88,0.1
+ORD-0360,2024-02-11,West,Chhattisgarh,Home Office,Technology,Machines,7,6080.23,-232.26,0.1
